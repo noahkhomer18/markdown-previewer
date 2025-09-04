@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown to HTML Previewer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Markdown Previewer</h1>
+            <p>Write markdown on the left, see HTML on the right</p>
+        </header>
+        
+        <div class="editor-container">
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <h3>Editor</h3>
+                    <button id="clear-btn" class="clear-btn">Clear</button>
+                </div>
+                <textarea id="markdown-editor" placeholder="Start typing your markdown here...
+
+# Example Headers
+## Subheader
+### Smaller header
+
+**Bold text** and *italic text*
+
+- List item 1
+- List item 2
+- List item 3
+
+1. Numbered item 1
+2. Numbered item 2
+
+[Link to Google](https://google.com)
+
+```javascript
+// Code block
+function hello() {
+    console.log('Hello, World!');
+}
+```
+
+> This is a blockquote
+
+---
+
+Happy writing!"></textarea>
+            </div>
+            
+            <div class="preview-panel">
+                <div class="panel-header">
+                    <h3>Preview</h3>
+                    <button id="copy-btn" class="copy-btn">Copy HTML</button>
+                </div>
+                <div id="html-preview" class="preview-content">
+                    <div class="welcome-message">
+                        <h2>Welcome to the Markdown Previewer!</h2>
+                        <p>Start typing in the editor on the left to see your markdown rendered as HTML here.</p>
+                        <div class="features">
+                            <h3>Supported Features:</h3>
+                            <ul>
+                                <li>Headers (H1-H6)</li>
+                                <li>Bold and italic text</li>
+                                <li>Lists (ordered and unordered)</li>
+                                <li>Links and images</li>
+                                <li>Code blocks and inline code</li>
+                                <li>Blockquotes</li>
+                                <li>Horizontal rules</li>
+                                <li>Tables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Built with HTML, CSS, and JavaScript</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
